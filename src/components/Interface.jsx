@@ -6,7 +6,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { GrLocation } from "react-icons/gr";
 import { FaChevronDown } from "react-icons/fa";
 import { ChevronLeft, ChevronRight } from 'lucide-react';
-import { Code2, Box, Palette, Terminal, Database } from 'lucide-react';
+import { GraduationCap } from 'lucide-react';
 import {ProjectCard} from '../components/ProjectCard';
 import { Send, Mail, ExternalLink } from 'lucide-react';
 import { FaInstagram } from "react-icons/fa";
@@ -14,6 +14,7 @@ import { SiGmail } from "react-icons/si";
 import { FaLinkedin } from "react-icons/fa";
 import { FaGithub } from "react-icons/fa";
 import { FaItchIo } from "react-icons/fa";
+import { SiFirebase, SiJavascript, SiOcaml, SiTypescript } from "react-icons/si";
 
 
 const Section = (props) => {
@@ -50,6 +51,7 @@ export const Interface = (props) => {
     <div className="flex flex-col items-center md:gap-[0rem] h-auto w-screen">
       <AboutSection setSection={setSection} />
       <SkillsSection />
+      <ExperienceSection />
       <ProjectsSection />
       <ContactSection />
     </div>
@@ -84,8 +86,13 @@ const AboutSection = (props) => {
         >
           Student and Developer
           <br/>
+          <div className="font-normal md:text-2xl text-lg text-gray-300 md:my-2 my-1">
+            Computer and Information Science
+            <br/>
+            at the University of Pennsylvania
+          </div>
           <div className="flex flex-row justify-start items-center p-0">
-            <GrLocation color="#c4b5fd" className="md:h-16 md:w-8 h-4 w-4  mr-1 md:mr-0"/> <span className=" font-light md:text-[32px] text-[18px] tracking-wide md:mx-1 text-violet-300 text-opacity-100">  Phoenixville, PA</span>
+            <GrLocation color="#c4b5fd" className="md:h-16 md:w-8 h-4 w-4  mr-1 md:mr-0"/> <span className=" font-light md:text-[32px] text-[18px] tracking-wide md:mx-1 text-violet-300 text-opacity-100">  Philadelphia, PA</span>
           </div>
         </motion.div>
         <motion.button
@@ -125,8 +132,102 @@ const skills = [
     icon: "../../assets/flutter1.png",
     description: "Cross-platform app development",
     color: "bg-blue-800/40",
-    hoverColor: "group-hover:bg-blue-800/50",
+    hoverColor: "group-hover:bg-blue-700/50",
     glow: "hover:shadow-blue-500/20"
+  },
+  {
+    category: "Web and Mobile Development",
+    tech: "React",
+    icon: "../../assets/react.svg",
+    description: "React and React Native apps",
+    color: "bg-cyan-800/40",
+    hoverColor: "group-hover:bg-cyan-700/50",
+    glow: "hover:shadow-cyan-500/20"
+  },
+  {
+    category: "Language",
+    tech: "TypeScript",
+    Icon: SiTypescript,
+    iconColor: "#3178C6",
+    description: "Typed web and mobile apps",
+    color: "bg-blue-800/40",
+    hoverColor: "group-hover:bg-blue-700/50",
+    glow: "hover:shadow-blue-500/20"
+  },
+  {
+    category: "Language",
+    tech: "JavaScript",
+    Icon: SiJavascript,
+    iconColor: "#F7DF1E",
+    description: "Web applications",
+    color: "bg-yellow-800/40",
+    hoverColor: "group-hover:bg-yellow-700/50",
+    glow: "hover:shadow-yellow-500/20"
+  },
+  {
+    category: "Language",
+    tech: "Python",
+    icon: "../../assets/python1.png",
+    description: "Backend, data and machine learning",
+    color: "bg-yellow-800/40",
+    hoverColor: "group-hover:bg-yellow-700/50",
+    glow: "hover:shadow-yellow-500/20"
+  },
+  {
+    category: "Language",
+    tech: "Java",
+    icon: "../../assets/javalogo.png",
+    description: "Object-oriented programming",
+    color: "bg-teal-800/40",
+    hoverColor: "group-hover:bg-teal-700/50",
+    glow: "hover:shadow-teal-500/20"
+  },
+  {
+    category: "Language",
+    tech: "OCaml",
+    Icon: SiOcaml,
+    iconColor: "#EC6813",
+    description: "Functional programming",
+    color: "bg-orange-800/40",
+    hoverColor: "group-hover:bg-orange-700/50",
+    glow: "hover:shadow-orange-500/20"
+  },
+  {
+    category: "Web Development",
+    tech: "HTML/CSS",
+    icon: "../../assets/htmllogo.png",
+    description: "Page structure and styling",
+    color: "bg-orange-800/40",
+    hoverColor: "group-hover:bg-orange-700/50",
+    glow: "hover:shadow-orange-500/20"
+  },
+  {
+    category: "Backend Development",
+    tech: "Node.js",
+    icon: "../../assets/nodejslogo.png",
+    description: "Server-side JavaScript",
+    color: "bg-green-800/40",
+    hoverColor: "group-hover:bg-green-700/50",
+    glow: "hover:shadow-green-500/20"
+  },
+  {
+    category: "Styling",
+    tech: "Tailwind",
+    icon: "../../assets/tailwind.png",
+    description: "Utility-first CSS",
+    color: "bg-emerald-800/40",
+    hoverColor: "group-hover:bg-emerald-700/50",
+    glow: "hover:shadow-emerald-500/20"
+  },
+  {
+    category: "Backend Development",
+    tech: "Firebase",
+    Icon: SiFirebase,
+    iconColor: "#FFCA28",
+    description: "Cloud backend",
+    color: "bg-yellow-800/40",
+    hoverColor: "group-hover:bg-yellow-700/50",
+    glow: "hover:shadow-yellow-500/20"
   },
   {
     category: "Game Development",
@@ -137,111 +238,27 @@ const skills = [
     hoverColor: "group-hover:bg-purple-700/50",
     glow: "hover:shadow-purple-500/20"
   },
-  {
-    category: "Frontend Development",
-    tech: "React.js",
-    icon: "../../assets/react.svg",
-    description: "Web application development",
-    color: "bg-cyan-800/40",
-    hoverColor: "group-hover:bg-cyan-700/50",
-    glow: "hover:shadow-cyan-500/20"
-  },
-  {
-    category: "Styling",
-    tech: "JAVA",
-    icon: "../../assets/javalogo.png",
-    description: "Modern CSS framework",
-    color: "bg-teal-800/40",
-    hoverColor: "group-hover:bg-teal-700/50",
-    glow: "hover:shadow-teal-500/20"
-  },
-  {
-    category: "Machine Learning",
-    tech: "Python",
-    icon: "../../assets/python1.png",
-    description: "Backend & automation",
-    color: "bg-yellow-800/40",
-    hoverColor: "group-hover:bg-yellow-700/50",
-    glow: "hover:shadow-yellow-500/20"
-  },
-  {
-    category: "Styling",
-    tech: "Tailwind",
-    icon: "../../assets/tailwind.png",
-    description: "Modern CSS framework",
-    color: "bg-emerald-800/40",
-    hoverColor: "group-hover:bg-emerald-700/50",
-    glow: "hover:shadow-emerald-500/20"
-  },
-  {
-    category: "Styling",
-    tech: "Node.js",
-    icon: "../../assets/nodejslogo.png",
-    description: "Modern CSS framework",
-    color: "bg-green-800/40",
-    hoverColor: "group-hover:bg-green-700/50",
-    glow: "hover:shadow-green-500/20"
-  },
-  {
-    category: "Styling",
-    tech: "HTML",
-    icon: "../../assets/htmllogo.png",
-    description: "Modern CSS framework",
-    color: "bg-orange-800/40",
-    hoverColor: "group-hover:bg-orange-700/50",
-    glow: "hover:shadow-orange-500/20"
-  },
-  
-  {
-    category: "Styling",
-    tech: "CSS",
-    icon: "../../assets/csslogo.png",
-    description: "Modern CSS framework",
-    color: "bg-violet-800/40",
-    hoverColor: "group-hover:bg-violet-700/50",
-    glow: "hover:shadow-violet-500/20"
-
-  },
-  {
-    category: "Styling",
-    tech: "Supabase",
-    icon: "../../assets/supabaselogo.png",
-    description: "Modern CSS framework",
-    color: "bg-green-800/40",
-    hoverColor: "group-hover:bg-green-700/50",
-    glow: "hover:shadow-green-500/20"
-  },
-  {
-    category: "Styling",
-    tech: "Github",
-    icon: "../../assets/githublogo.png",
-    description: "Modern CSS framework",
-    color: "bg-indigo-800/40",
-    hoverColor: "group-hover:bg-indigo-700/50",
-    glow: "hover:shadow-indigo-500/20"
-  },
-  {
-    category: "Styling",
-    tech: "VSCODE",
-    icon: "../../assets/vscodelogo.png",
-    description: "Modern CSS framework",
-    color: "bg-purple-800/40",
-    hoverColor: "group-hover:bg-purple-700/50",
-    glow: "hover:shadow-purple-500/20"
-  },
 ];
-const languages = [
+
+const education = [
   {
-    title: "🇫🇷 French",
-    level: 100,
+    name: "University of Pennsylvania",
+    location: "Philadelphia, PA",
+    dates: "Expected May 2030",
+    degree: "B.S.E. in Computer and Information Science",
+    details: [
+      { label: "Coursework", text: "Programming Languages & Techniques (OCaml, Java)" },
+    ],
   },
   {
-    title: "🇺🇸 English",
-    level: 80,
-  },
-  {
-    title: "🇯🇵 Japanese",
-    level: 20,
+    name: "The Hill School",
+    location: "Pottstown, PA",
+    dates: "2022-2026",
+    logo: "../../assets/hilllogoportfolio2.png",
+    details: [
+      { label: "Leadership", text: "Student Government Co-President, Technology Student Association President" },
+      { label: "Awards", text: "Hill School prizes for Excellence in Engineering and Excellence in Technology" },
+    ],
   },
 ];
 
@@ -375,7 +392,11 @@ const SkillsSection = () => {
                   <div className="content">
                     <div className="flex flex-col items-center gap-2">
                       <div className="icon-bg w-[74px] h-[74px] rounded-lg justify-center items-center flex flex-col">
-                          <img src={skill.icon} className="bg-transparent object-contain w-[74px] h-[74px]"/>
+                          {skill.Icon ? (
+                            <skill.Icon size={60} color={skill.iconColor} />
+                          ) : (
+                            <img src={skill.icon} alt="" className="bg-transparent object-contain w-[74px] h-[74px]"/>
+                          )}
                       </div>
                       <div>
                         <h3 className="font-semibold  tracking-wider md:text-md text-sm group-hover:text-gray-300 text-gray-400">
@@ -409,22 +430,33 @@ const SkillsSection = () => {
                           Education
         
                         </h2>
-            <div className="mt-4 md:mt-8 space-y-2 md:space-y-4 text-gray-200/80 bg-indigo-900/50 border-2 border-indigo-600/70 p-6 rounded-2xl tracking-wider flex flex-col justify-center items-start">
-                  <span className="flex flex-row items-center justify-between w-full h-min">
-                    <div className="md:text-4xl text-2xl font-bold">The Hill School</div>
-                    <div className="w-[80px] h-[80px]">
-                      <img src="../../assets/hilllogoportfolio2.png"></img>
-                    </div>
-
-                  </span>
-                  <div className="flex flex-row items-center justify-start text-md md:text-2xl">
-                        <div className="">Pottstown, PA</div>
-                        <div className="ml-4 md:text-lg text-sm font-extralight">2022-2026 (11th)</div>
-
+            <div className="mt-4 md:mt-8 space-y-4">
+              {education.map((school) => (
+                <div
+                  key={school.name}
+                  className="space-y-1 2xl:space-y-2 text-gray-200/80 bg-indigo-900/50 border-2 border-indigo-600/70 p-4 2xl:p-6 rounded-2xl tracking-wide"
+                >
+                  <div className="flex flex-row items-center justify-between gap-4">
+                    <div className="text-2xl 2xl:text-3xl font-bold">{school.name}</div>
+                    {school.logo ? (
+                      <img src={school.logo} alt="" className="w-14 h-14 object-contain shrink-0" />
+                    ) : (
+                      <GraduationCap size={48} className="text-indigo-300 shrink-0" />
+                    )}
                   </div>
-                  <div className="md:text-xl text-sm italic text-gray-200/70"> Prestigious Coeducational Preparatory Boarding School </div>
-                  <div className="md:text-xl text-sm text-gray-200/60"> <span className="text-gray-100/70 font-semibold">Activities and Societies: </span>Student Government Association (10th Grade Representative, 11th Grade Representative), Technology Student Association ( Officer), DECA member, DEI Council, South Asian Student Association Co-President, Day Student Prefect, Varsity Tennis </div>
-                  <div className="md:text-xl text-sm text-gray-200/60"> <span className="text-gray-100/70 font-semibold">Awards and Honors: </span> The Sander's Family Prize for Excellence in Engineering, The Thomas G. Ruth Prize For Excellence in Technology, Codementum International Coding Competition 1st Place </div>
+                  <div className="text-base 2xl:text-lg">
+                    {school.location}
+                    <span className="ml-3 text-sm 2xl:text-base font-light whitespace-nowrap">{school.dates}</span>
+                  </div>
+                  {school.degree && <div className="text-base 2xl:text-lg italic text-gray-200/70">{school.degree}</div>}
+                  {school.details.map(({ label, text }) => (
+                    <div key={label} className="text-sm 2xl:text-base text-gray-200/60">
+                      <span className="text-gray-100/70 font-semibold">{label}: </span>
+                      {text}
+                    </div>
+                  ))}
+                </div>
+              ))}
             </div>
         </div>
 
@@ -434,6 +466,121 @@ const SkillsSection = () => {
     </Section>
   );
 };
+
+const experience = [
+  {
+    role: "Software Developer",
+    org: "Hack4Impact at Penn",
+    dates: "Oct 2026 - Present",
+    tags: ["React", "TypeScript"],
+    summary: "Building the admin side of an app that tracks student volunteers' documents for Penn's Netter Center.",
+    bullets: [
+      "Built the admin side of an app tracking student volunteers' background-check documents for Penn's Netter Center, in a 3-person group on a 12-person team",
+      "Created a review queue with keyboard shortcuts where staff approve documents or reject them with a reason",
+      "Added a progress dashboard, student filters, a roster upload preview and admin settings",
+    ],
+  },
+  {
+    role: "Contract Mobile Developer",
+    org: "Glimpse",
+    dates: "Dec 2025 - Mar 2026",
+    tags: ["React Native", "Expo", "TypeScript"],
+    summary: "Built front-end features for a social activity-planning app under contract with the startup's founders.",
+    bullets: [
+      "Built front-end features for a social activity-planning app under a paid contract with the startup's founders",
+      "Created a social page of animated activity bubbles, a list of curated activities and custom map icons",
+      "Developed journal screens, a multi-step onboarding flow and swipe navigation for the calendar",
+    ],
+  },
+];
+
+const researchAndLeadership = [
+  {
+    role: "Research Co-author",
+    org: "Texas A&M University and The Hill School",
+    dates: "2025",
+    summary: "Presented a work-in-progress paper on students' use of generative AI in engineering design at ASEE 2025.",
+  },
+  {
+    role: "MIT Beaver Works Summer Institute",
+    org: "Serious Games with AI",
+    dates: "Summer 2025",
+    summary: "Designed and built a game that measures how time pressure affects moral decision-making.",
+  },
+  {
+    role: "Penn South Asia Society",
+    org: "Fundraising Chair (2027), Freshman Board Liaison (2026)",
+    dates: "2026 - Present",
+  },
+  {
+    role: "Technology Student Association",
+    org: "President, The Hill School",
+    dates: "2025 - 2026",
+    summary: "Grew the chapter by more than 250% over 4 years and led it to its first national conference.",
+  },
+];
+
+const ExperienceCard = ({ item, index }) => (
+  <motion.div
+    className="text-gray-200/80 md:bg-indigo-900/50 bg-indigo-900/80 border border-indigo-600/70 md:p-3 2xl:p-4 px-3 py-2 rounded-xl"
+    initial={{ opacity: 0, y: 25 }}
+    whileInView={{ opacity: 1, y: 0 }}
+    transition={{ duration: 1, delay: 0.75 + index * 0.1 }}
+  >
+    <div className="flex flex-row items-baseline justify-between gap-3">
+      <h3 className="md:text-lg text-sm font-bold leading-tight">{item.role}</h3>
+      <span className="md:text-sm text-xs font-light whitespace-nowrap">{item.dates}</span>
+    </div>
+    <div className="md:text-base text-xs text-indigo-300">{item.org}</div>
+    {item.summary && (
+      <p className={`mt-1 md:text-sm text-xs text-gray-200/70 ${item.bullets ? "md:hidden" : "hidden md:block"}`}>
+        {item.summary}
+      </p>
+    )}
+    {item.bullets && (
+      <ul className="hidden md:block mt-2 pl-4 list-disc space-y-1 text-sm text-gray-200/70">
+        {item.bullets.map((bullet) => (
+          <li key={bullet}>{bullet}</li>
+        ))}
+      </ul>
+    )}
+    {item.tags && (
+      <div className="hidden md:flex flex-wrap gap-2 mt-3">
+        {item.tags.map((tag) => (
+          <span
+            key={tag}
+            className="px-3 py-1 bg-white/10 border border-white/20 rounded-full text-xs text-white font-semibold uppercase tracking-wider"
+          >
+            {tag}
+          </span>
+        ))}
+      </div>
+    )}
+  </motion.div>
+);
+
+const ExperienceSection = () => (
+  <Section mobileTop>
+    <div className="w-full flex flex-col md:flex-row md:justify-between md:gap-0 gap-4 md:px-8 px-1">
+      <div className="md:w-[40%] w-full">
+        <h2 className="text-3xl md:text-5xl font-bold text-gray-200/80">Experience</h2>
+        <div className="md:mt-6 mt-3 md:space-y-4 space-y-2">
+          {experience.map((item, index) => (
+            <ExperienceCard key={item.org} item={item} index={index} />
+          ))}
+        </div>
+      </div>
+      <div className="md:w-[32%] w-full">
+        <h2 className="text-xl md:text-2xl 2xl:text-4xl font-bold text-gray-200/80">Research & Leadership</h2>
+        <div className="md:mt-6 mt-2 space-y-2">
+          {researchAndLeadership.map((item, index) => (
+            <ExperienceCard key={item.role} item={item} index={index} />
+          ))}
+        </div>
+      </div>
+    </div>
+  </Section>
+);
 
 export const projects = [
   {
@@ -449,30 +596,28 @@ export const projects = [
     border: "border-purple-800",
     githubbg: "bg-purple-950",
     skillsUsed: ["Godot/GDScript", "HTML"],
-    github: "https:www.youtube.com/watch?v=EkYmS-FcjoI",
     isNew: false,
   },
   {
-    title: "Scrub Club",
-    url: "https://scrubclubscleaning.com",
-    description: "Scrub Club is a website that I created and deployed for the company Scrub Club, to help them attract users in the greater Collegeville Area. Featuring a responsive design, user testimonials, photos of results and a custom cleaning request tool, it has succesfully attracted hundreds of users and remains essential to the business.",
-    shortDesc: "A responsive business website for Scrub Club cleaning company with booking tools and testimonials.",
+    title: "PeakClips",
+    url: "https://peakclips.netlify.app",
+    description: "PeakClips is a fullstack social media app designed for sharing and viewing video clips and images, particularly of video games. The site functions as a secure React-based web app with a cloud backend and is constantly content-moderated by an advanced AI system. I built this app with Ambrose Cole while we were students at The Hill School, and it reached hundreds of users.",
+    shortDesc: "AI-moderated social media platform for sharing gaming clips and images, built with React.",
     type: "webapp",
-    image: "../../assets/projects/scrubclubs2.png",
-    color: "bg-cyan-600/50",
-    hoverColor: "group-hover:bg-cyan-700/50",
-    glow: "hover:shadow-cyan-500/20",
-    border: "border-cyan-500/70",
-    githubbg: "bg-cyan-950",
-    skillsUsed: ["React", "Tailwind"],
-    github: "https:www.youtube.com/watch?v=EkYmS-FcjoI",
+    image: "../../assets/projects/peakclips.png",
+    color: "bg-blue-700/50",
+    hoverColor: "group-hover:bg-blue-700/50",
+    glow: "hover:shadow-blue-500/20",
+    border: "border-blue-500",
+    githubbg: "bg-blue-950",
+    skillsUsed: ["React", "Tailwind", "Firebase"],
     isNew: false,
   },
   {
     title: "Clarity",
     url: "https://www.youtube.com/watch?v=EkYmS-FcjoI",
-    description: "Clarity is a mobile app that gives users powerful vision-accessibility tools with the help of AI. From colorblindness contrasting to visual question answering, Clarity provides an inclusive and empowering experience for users of all abilities. Clarity also won first place in the 2024 Congressional App Challenge, giving us the opportunity to present our app to many congressmen and congresswoman at #HouseOfCode.",
-    shortDesc: "Award-winning AI-powered mobile app for vision accessibility, winner of the 2024 Congressional App Challenge.",
+    description: "Clarity is an iOS app that gives users powerful vision-accessibility tools with the help of AI, including magnification, colorblind filters, text-to-speech and photo question answering. Built in a team of three, it won first place in the 2024 Congressional App Challenge (PA-04) and has passed 1,000 downloads.",
+    shortDesc: "AI-powered iOS app for vision accessibility with 1,000+ downloads. 1st place, 2024 Congressional App Challenge (PA-04).",
     type: "app",
     image: "../../assets/projects/clarity3.jpeg",
     image2: "../../assets/projects/clarity.jpeg",
@@ -483,14 +628,13 @@ export const projects = [
     border: "border-sky-500",
     githubbg: "bg-sky-950",
     skillsUsed: ["Flutter/Dart", "Python"],
-    github: "https:www.youtube.com/watch?v=EkYmS-FcjoI",
-    isNew: true,
+    isNew: false,
   },
   {
     title: "WriteRight",
     url: "https://apps.apple.com/us/app/writeright/id6461645586",
-    description: "WriteRight is an iOS app that I developed individually between December 2022 and August 2023, and it allows users to scan and analyze handwritten text for grammar and spelling errors. After its release, it has accumulated over 3,500 downloads from over 50 countries, and won second place in the 2023 Congressional App Challenge.",
-    shortDesc: "iOS app for scanning and analyzing handwritten text, with 3,500+ downloads across 50+ countries.",
+    description: "WriteRight is an iOS app that I developed individually between December 2022 and August 2023. It lets users scan handwritten text and corrects its spelling and grammar. It has passed 5,000 downloads and won second place in the 2023 Congressional App Challenge.",
+    shortDesc: "iOS app that scans handwriting and corrects spelling and grammar, with 5,000+ downloads.",
     type: "app",
     image: "../../assets/projects/writeright3.jpeg",
     image2: "../../assets/projects/writeright2.jpg",
@@ -500,24 +644,7 @@ export const projects = [
     glow: "hover:shadow-red-500/20",
     border: "border-red-400/70",
     githubbg: "bg-red-950",
-    skillsUsed: ["Flutter/Dart", "Python"],
-    github: "https:www.youtube.com/watch?v=EkYmS-FcjoI",
-    isNew: false,
-  },
-  {
-    title: "PeakClips",
-    url: "https://peakclips.netlify.app",
-    description: "PeakClips is a fullstack social media app designed for sharing and viewing video clips and images, particularly of video games. The site functions as a secure React-based web app with a cloud backend and is constantly content-moderated by an advanced AI system. I built this app with fellow Hill student Ambrose Cole, and we have accumulated hundreds of users since its creation.",
-    shortDesc: "AI-moderated social media platform for sharing gaming clips and images, built with React.",
-    type: "webapp",
-    image: "../../assets/projects/peakclips.png",
-    color: "bg-blue-700/50",
-    hoverColor: "group-hover:bg-blue-700/50",
-    glow: "hover:shadow-blue-500/20",
-    border: "border-blue-500",
-    githubbg: "bg-blue-950",
-    skillsUsed: ["React", "Tailwind"],
-    github: "https:www.youtube.com/watch?v=EkYmS-FcjoI",
+    skillsUsed: ["Flutter/Dart", "Google ML Kit", "LanguageTool"],
     isNew: false,
   },
 ];
@@ -732,7 +859,7 @@ const ContactSection = () => {
       color: "bg-blue-800/40",
       hoverColor: "group-hover:bg-blue-800/50",
       glow: "hover:shadow-blue-500/20",
-      link: "https://www.linkedin.com/in/ayaan-rege/details/education/"
+      link: "https://www.linkedin.com/in/ayaan-rege/"
     },
     {
       category: "Github",
