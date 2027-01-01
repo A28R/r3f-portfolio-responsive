@@ -10,7 +10,6 @@ import { GraduationCap } from 'lucide-react';
 import {ProjectCard} from '../components/ProjectCard';
 import { Send, Mail, ExternalLink } from 'lucide-react';
 import { FaInstagram } from "react-icons/fa";
-import { SiGmail } from "react-icons/si";
 import { FaLinkedin } from "react-icons/fa";
 import { FaGithub } from "react-icons/fa";
 import { FaItchIo } from "react-icons/fa";
@@ -64,13 +63,13 @@ const AboutSection = (props) => {
     <Section mobileTop >
       <div className="w-full md:h-auto h-screen">
       <div className="md:hidden sm:mt-4 mt-0 w-2/3 px-1 py-2 flex flex-row items-center justify-start text-xs font-semibold text-yellow-100/60 bg-yellow-600/60 rounded-lg"><span><IoIosWarning size={28} className="mr-2 ml-1"/></span> Desktop experience recommended, some content may be omitted </div>
-        <motion.h1 className="text-3xl md:text-5xl md:h-auto text-gray-300 font-extrabold leading-snug mt-2 sm:mt-6 md:mt-0 ">
+        <motion.h1 className="text-3xl 2xl:text-4xl md:h-auto text-gray-300 font-extrabold leading-snug mt-2 sm:mt-6 md:mt-0 ">
           Hi, I'm
           <br />
-          <motion.div className="md:my-1 text-indigo-400 md:text-7xl text-4xl font-extrabold drop-shadow-[0px_0px_38px_rgba(115,91,236,1)] ">Ayaan Rege</motion.div>
+          <motion.div className="md:my-1 text-indigo-400 text-4xl xl:text-5xl 2xl:text-6xl font-extrabold drop-shadow-[0px_0px_38px_rgba(115,91,236,1)] ">Ayaan Rege</motion.div>
         </motion.h1>
         <motion.div
-          className="text-2xl md:text-4xl text-gray-200 leading-snug font-semibold text-opacity-90 mt-3 md:mt-4"
+          className="text-2xl md:text-xl xl:text-2xl 2xl:text-3xl text-gray-200 leading-snug font-semibold text-opacity-90 mt-3 md:mt-4"
           initial={{
             opacity: 0,
             y: 25,
@@ -86,13 +85,9 @@ const AboutSection = (props) => {
         >
           Student and Developer
           <br/>
-          <div className="font-normal md:text-2xl text-lg text-gray-300 md:my-2 my-1">
-            Computer and Information Science
-            <br/>
-            at the University of Pennsylvania
-          </div>
+          <div className="font-normal text-lg xl:text-xl 2xl:text-2xl text-gray-300 my-1">CS @ UPenn</div>
           <div className="flex flex-row justify-start items-center p-0">
-            <GrLocation color="#c4b5fd" className="md:h-16 md:w-8 h-4 w-4  mr-1 md:mr-0"/> <span className=" font-light md:text-[32px] text-[18px] tracking-wide md:mx-1 text-violet-300 text-opacity-100">  Philadelphia, PA</span>
+            <GrLocation color="#c4b5fd" className="2xl:h-8 2xl:w-8 md:h-6 md:w-6 h-4 w-4 mr-1"/> <span className=" font-light 2xl:text-[26px] xl:text-[22px] text-[18px] tracking-wide md:mx-1 text-violet-300 text-opacity-100">  Philadelphia, PA</span>
           </div>
         </motion.div>
         <motion.button
@@ -245,7 +240,7 @@ const education = [
     name: "University of Pennsylvania",
     location: "Philadelphia, PA",
     dates: "Expected May 2030",
-    degree: "B.S.E. in Computer and Information Science",
+    degree: "B.S.E. in Computer Science",
     details: [
       { label: "Coursework", text: "Programming Languages & Techniques (OCaml, Java)" },
     ],
@@ -882,13 +877,13 @@ const ContactSection = () => {
     },
     {
       category: "Email",
-      username: "ayrege08@gmail.com",
-      icon: <SiGmail size={24}/>,
+      username: "yarg@engineering.upenn.edu",
+      icon: <Mail size={24}/>,
       description: "Web application development",
       color: "bg-cyan-800/40",
       hoverColor: "group-hover:bg-cyan-700/50",
       glow: "hover:shadow-cyan-500/20",
-      link: "mailto:ayrege08@gmail.com"
+      link: "mailto:yarg@engineering.upenn.edu"
     },
     {
       category: "Instagram",
