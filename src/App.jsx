@@ -1,7 +1,6 @@
 import { Scroll, ScrollControls } from "@react-three/drei";
 import { Canvas } from "@react-three/fiber";
 import { MotionConfig } from "framer-motion";
-import { Leva } from "leva";
 import { Suspense, useEffect, useState } from "react";
 import { Cursor } from "./components/Cursor";
 import { Experience } from "./components/Experience";
@@ -30,7 +29,7 @@ function App() {
       >
         <Canvas shadows camera={{ position: [0, 3, 10], fov: 42 }}>
           <color attach="background" args={["#10002B"]} />
-          <ScrollControls pages={4} damping={0}>
+          <ScrollControls pages={5} damping={0}>
             <ScrollManager section={section} onSectionChange={setSection} />
             <Scroll>
               <Suspense>
@@ -51,7 +50,6 @@ function App() {
         />
         <Cursor />
       </MotionConfig>
-      <Leva hidden />
     </>
   );
 }

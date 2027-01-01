@@ -13,7 +13,7 @@ import * as THREE from "three";
 export function Office(props) {
   const { section } = props;
   const { nodes, materials } = useGLTF("models/scene.gltf");
-  const texture = useTexture("textures/baked.jpg");
+  const texture = useTexture("textures/baked.webp");
   const textureVSCode = useVideoTexture("textures/vscode.mp4");
 
   texture.flipY = false;
@@ -347,4 +347,4 @@ export function Office(props) {
 }
 
 useGLTF.preload("models/scene.gltf");
-useTexture.preload("textures/baked.jpg");
+useTexture.preload("textures/baked.webp");

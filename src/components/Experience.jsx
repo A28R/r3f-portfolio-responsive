@@ -44,7 +44,7 @@ export const Experience = (props) => {
   useEffect(() => {
     setCharacterAnimation("Falling");
     setTimeout(() => {
-      setCharacterAnimation(section === 0 ? "Typing" : section==3 ? "Contact":section==2 ? "Projects":"Standing");
+      setCharacterAnimation(section === 0 ? "Typing" : section === 4 ? "Contact" : section === 3 ? "Projects":"Standing");
     }, 600);
   }, [section]);
 
@@ -53,8 +53,8 @@ export const Experience = (props) => {
   useFrame((state) => {
     let curSection = Math.floor(data.scroll.current * data.pages);
 
-    if (curSection > 3) {
-      curSection = 3;
+    if (curSection > 4) {
+      curSection = 4;
     }
 
     if (curSection !== section) {
@@ -112,8 +112,20 @@ export const Experience = (props) => {
             zIndex: 80,
           },
           2: {
+            y: -viewport.height * 2 + 1,
+            x: isMobile ? 0.3 : 0.15,
+            z: 7,
+            rotateX: 0,
+            rotateY: isMobile ? -Math.PI / 2 : 0,
+            rotateZ: 0,
+            scaleX: 1,
+            scaleY: 1,
+            scaleZ: 1,
+            zIndex: 80,
+          },
+          3: {
             x: isMobile ? -1.4 : -2.6,
-            y: -viewport.height * 2.38,
+            y: -viewport.height * 3.38,
             z: 0,
             rotateX: 0,
             rotateY: Math.PI / 2,
@@ -123,8 +135,8 @@ export const Experience = (props) => {
             scaleZ: 1,
             zIndex: 80,
           },
-          3: {
-            y: -viewport.height * 3 + 1.3,
+          4: {
+            y: -viewport.height * 4 + 1.3,
             x: 0.44,
             z: 8.5,
             rotateX: 0,
@@ -176,9 +188,13 @@ export const Experience = (props) => {
           -10,
         ]}
         animate={{
-          z: section === 1 ? 5 : 0,
+          z: section === 1 || section === 2 ? 5 : 0,
           y:
-          isMobile?-viewport.height*section:-viewport.height*1.4*section,
+          isMobile
+              ? -viewport.height * section
+              : section < 2
+              ? -viewport.height * 1.4 * section
+              : -viewport.height * (1.4 * (section - 1) + 1),
             // section === 1 ? -viewport.height*1.4 : isMobile ? -viewport.height : -1.5 * officeScaleRatio,
         }}
       >
@@ -223,7 +239,6 @@ export const Experience = (props) => {
         </Float>
 
       </motion.group>
-      {/* <Projects /> */}
 
 
     </>
