@@ -1,6 +1,5 @@
 import { ValidationError, useForm } from "@formspree/react";
 import { IoIosWarning } from "react-icons/io";
-import { useAtom } from "jotai";
 import React from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { GrLocation } from "react-icons/gr";
@@ -124,7 +123,7 @@ const skills = [
   {
     category: "Mobile Development",
     tech: "Flutter",
-    icon: "../../assets/flutter1.png",
+    icon: "../../assets/flutter1.webp",
     description: "Cross-platform app development",
     color: "bg-blue-800/40",
     hoverColor: "group-hover:bg-blue-700/50",
@@ -162,7 +161,7 @@ const skills = [
   {
     category: "Language",
     tech: "Python",
-    icon: "../../assets/python1.png",
+    icon: "../../assets/python1.webp",
     description: "Backend, data and machine learning",
     color: "bg-yellow-800/40",
     hoverColor: "group-hover:bg-yellow-700/50",
@@ -171,7 +170,7 @@ const skills = [
   {
     category: "Language",
     tech: "Java",
-    icon: "../../assets/javalogo.png",
+    icon: "../../assets/javalogo.webp",
     description: "Object-oriented programming",
     color: "bg-teal-800/40",
     hoverColor: "group-hover:bg-teal-700/50",
@@ -190,7 +189,7 @@ const skills = [
   {
     category: "Web Development",
     tech: "HTML/CSS",
-    icon: "../../assets/htmllogo.png",
+    icon: "../../assets/htmllogo.webp",
     description: "Page structure and styling",
     color: "bg-orange-800/40",
     hoverColor: "group-hover:bg-orange-700/50",
@@ -199,7 +198,7 @@ const skills = [
   {
     category: "Backend Development",
     tech: "Node.js",
-    icon: "../../assets/nodejslogo.png",
+    icon: "../../assets/nodejslogo.webp",
     description: "Server-side JavaScript",
     color: "bg-green-800/40",
     hoverColor: "group-hover:bg-green-700/50",
@@ -208,7 +207,7 @@ const skills = [
   {
     category: "Styling",
     tech: "Tailwind",
-    icon: "../../assets/tailwind.png",
+    icon: "../../assets/tailwind.webp",
     description: "Utility-first CSS",
     color: "bg-emerald-800/40",
     hoverColor: "group-hover:bg-emerald-700/50",
@@ -227,7 +226,7 @@ const skills = [
   {
     category: "Game Development",
     tech: "Godot",
-    icon: "../../assets/godot.png",
+    icon: "../../assets/godot.webp",
     description: "2D/3D game creation",
     color: "bg-purple-800/40",
     hoverColor: "group-hover:bg-purple-700/50",
@@ -249,7 +248,7 @@ const education = [
     name: "The Hill School",
     location: "Pottstown, PA",
     dates: "2022-2026",
-    logo: "../../assets/hilllogoportfolio2.png",
+    logo: "../../assets/hilllogoportfolio2.webp",
     details: [
       { label: "Leadership", text: "Student Government Co-President, Technology Student Association President" },
       { label: "Awards", text: "Hill School prizes for Excellence in Engineering and Excellence in Technology" },
@@ -584,7 +583,7 @@ export const projects = [
     description: "House of the Baron is a single-player adventure game that I developed with a team for the Technology Student Association. It follows a lone adventurer as he travels through an old haunted mansion. As he progresses through the house, he faces different enemies and fights the ghosts of the previous inhabitants. This game qualified us for the National TSA Conference.",
     shortDesc: "A single-player adventure game set in a haunted mansion, developed for the Technology Student Association.",
     type: "Web Game",
-    image: "../../assets/projects/hotb.png",
+    image: "../../assets/projects/hotb.webp",
     color: "bg-purple-800/50",
     hoverColor: "group-hover:bg-purple-80/50",
     glow: "hover:shadow-purple-600/20",
@@ -599,7 +598,7 @@ export const projects = [
     description: "PeakClips is a fullstack social media app designed for sharing and viewing video clips and images, particularly of video games. The site functions as a secure React-based web app with a cloud backend and is constantly content-moderated by an advanced AI system. I built this app with Ambrose Cole while we were students at The Hill School, and it reached hundreds of users.",
     shortDesc: "AI-moderated social media platform for sharing gaming clips and images, built with React.",
     type: "webapp",
-    image: "../../assets/projects/peakclips.png",
+    image: "../../assets/projects/peakclips.webp",
     color: "bg-blue-700/50",
     hoverColor: "group-hover:bg-blue-700/50",
     glow: "hover:shadow-blue-500/20",
@@ -614,9 +613,9 @@ export const projects = [
     description: "Clarity is an iOS app that gives users powerful vision-accessibility tools with the help of AI, including magnification, colorblind filters, text-to-speech and photo question answering. Built in a team of three, it won first place in the 2024 Congressional App Challenge (PA-04) and has passed 1,000 downloads.",
     shortDesc: "AI-powered iOS app for vision accessibility with 1,000+ downloads. 1st place, 2024 Congressional App Challenge (PA-04).",
     type: "app",
-    image: "../../assets/projects/clarity3.jpeg",
-    image2: "../../assets/projects/clarity.jpeg",
-    image3: "../../assets/projects/clarity4.jpeg",
+    image: "../../assets/projects/clarity3.webp",
+    image2: "../../assets/projects/clarity.webp",
+    image3: "../../assets/projects/clarity4.webp",
     color: "bg-sky-500/50",
     hoverColor: "group-hover:bg-sky-700/50",
     glow: "hover:shadow-sky-500/20",
@@ -631,9 +630,9 @@ export const projects = [
     description: "WriteRight is an iOS app that I developed individually between December 2022 and August 2023. It lets users scan handwritten text and corrects its spelling and grammar. It has passed 5,000 downloads and won second place in the 2023 Congressional App Challenge.",
     shortDesc: "iOS app that scans handwriting and corrects spelling and grammar, with 5,000+ downloads.",
     type: "app",
-    image: "../../assets/projects/writeright3.jpeg",
-    image2: "../../assets/projects/writeright2.jpg",
-    image3: "../../assets/projects/writeright4.jpg",
+    image: "../../assets/projects/writeright3.webp",
+    image2: "../../assets/projects/writeright2.webp",
+    image3: "../../assets/projects/writeright4.webp",
     color: "bg-red-500/50",
     hoverColor: "group-hover:bg-red-700/50",
     glow: "hover:shadow-red-500/20",

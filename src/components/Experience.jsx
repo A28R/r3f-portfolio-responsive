@@ -239,7 +239,6 @@ export const Experience = (props) => {
         </Float>
 
       </motion.group>
-      {/* <Projects /> */}
 
 
     </>
